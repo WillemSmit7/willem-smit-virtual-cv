@@ -1,0 +1,15 @@
+.education-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.education-card, .achievement, .languages { border: 1px solid var(--border); background: var(--surface); }
+.education-card { min-height: 28rem; padding: clamp(1.6rem, 4vw, 2.6rem); }
+.education-top { display: flex; justify-content: space-between; color: var(--muted); font: .66rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+.education-index { color: var(--accent); }
+.institution { margin: 3rem 0 .6rem; color: var(--accent); font: 700 .78rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+h3 { max-width: 520px; margin: 0 0 1rem; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.15; letter-spacing: -.04em; }
+.status { color: var(--text); font-size: .8rem; }
+ul { margin: 2rem 0 0; padding: 1.5rem 0 0; border-top: 1px solid var(--border); list-style: none; }
+li { position: relative; padding-left: 1rem; color: var(--muted); font-size: .8rem; line-height: 1.65; } li + li { margin-top: .65rem; } li::before { content: ''; position: absolute; left: 0; top: .62rem; width: .3rem; height: .3rem; border-radius: 50%; background: var(--accent); }
+.achievement, .languages { display: flex; align-items: center; gap: 1.5rem; padding: 1.6rem 2rem; }
+.achievement-value { color: var(--accent); font: 700 clamp(2.6rem, 6vw, 4rem)/1 var(--font-mono); letter-spacing: -.08em; }.achievement-value small { font-size: .4em; }
+.achievement b, .languages > p { color: var(--text); font-size: .82rem; }.achievement p { margin: .3rem 0 0; color: var(--muted); font-size: .72rem; }
+.languages { justify-content: space-between; }.languages > p { margin: 0; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }.languages div { display: flex; flex-direction: column; gap: .3rem; }.languages span { color: var(--muted); font-size: .72rem; }.languages b { color: var(--accent); font-size: .8rem; }
+@media (max-width: 760px) { .education-grid { grid-template-columns: 1fr; }.education-card { min-height: auto; }.languages { flex-wrap: wrap; } }

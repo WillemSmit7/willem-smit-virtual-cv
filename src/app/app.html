@@ -1,0 +1,22 @@
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<app-navigation />
+<main id="main-content">
+  <app-hero />
+  <app-about />
+  <app-experience />
+  <app-projects />
+  <app-skills />
+  <app-education />
+  <app-contact />
+</main>
+<app-footer />
+<button
+  class="back-to-top"
+  type="button"
+  [class.visible]="showBackToTop()"
+  [attr.tabindex]="showBackToTop() ? 0 : -1"
+  aria-label="Back to top"
+  (click)="scrollToTop()"
+>
+  ↑
+</button>

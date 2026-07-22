@@ -1,0 +1,6 @@
+footer { border-top: 1px solid var(--border); background: var(--contact-background); }
+.footer-inner { min-height: 6.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.brand { color: var(--text); font: 800 1rem var(--font-mono); }.brand span { color: var(--accent); }
+p, .footer-inner > a:last-child { color: var(--muted); font: .63rem var(--font-mono); text-transform: uppercase; letter-spacing: .08em; }
+p span { padding: 0 .5rem; color: var(--border-strong); }.footer-inner > a:last-child:hover { color: var(--accent); }
+@media (max-width: 580px) { .footer-inner { flex-wrap: wrap; padding-top: 1.5rem; padding-bottom: 1.5rem; } p { order: 3; width: 100%; margin: 0; } }

@@ -1,0 +1,11 @@
+.skills-layout { display: grid; grid-template-columns: minmax(220px, .55fr) minmax(0, 1.45fr); gap: clamp(3rem, 9vw, 9rem); }
+.skills-intro { position: sticky; top: calc(var(--header-height) + 3rem); align-self: start; }
+.skills-intro > p { max-width: 320px; color: var(--muted); font-size: .9rem; line-height: 1.75; }
+.skill-groups { border-top: 1px solid var(--border); }
+.skill-group { display: grid; grid-template-columns: 3rem minmax(150px, .55fr) 1fr; gap: 1rem; padding: 2rem 0; border-bottom: 1px solid var(--border); }
+.skill-number { color: var(--accent); font: .67rem var(--font-mono); }
+h3 { margin: 0; font-size: 1rem; letter-spacing: -.02em; }
+ul { display: flex; flex-wrap: wrap; gap: .55rem; margin: 0; padding: 0; list-style: none; }
+li { padding: .45rem .7rem; border: 1px solid var(--border); border-radius: .35rem; color: var(--muted); background: var(--surface); font-size: .72rem; }
+@media (max-width: 800px) { .skills-layout { grid-template-columns: 1fr; }.skills-intro { position: static; } }
+@media (max-width: 560px) { .skill-group { grid-template-columns: 2rem 1fr; } .skill-group ul { grid-column: 2; } }
